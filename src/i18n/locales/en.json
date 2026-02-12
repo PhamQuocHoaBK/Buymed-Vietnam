@@ -1,0 +1,13 @@
+{
+    "product": {
+        "searchPlaceholder": "Search by name, SKU, manufacturer...",
+        "productCount": "{{count}} products",
+        "emptyTitle": "No products found",
+        "emptySubtitle": "Try a different search keyword"
+    },
+    "cart": {
+        "sku": "SKU",
+        "qty": "Qty",
+        "total": "Total"
+    }
+}

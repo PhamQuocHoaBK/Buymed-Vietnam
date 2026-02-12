@@ -1,0 +1,4 @@
+export const PRODUCT_CONSTANTS = {
+  ALL_CATEGORY: 'All',
+  DEBOUNCE_DELAY: 300,
+};

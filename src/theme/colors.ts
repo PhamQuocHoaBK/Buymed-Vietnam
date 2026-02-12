@@ -1,0 +1,25 @@
+export const Colors = {
+  primary: '#2D5F2D',
+  background: '#F7FAFC',
+  surface: '#FFFFFF',
+  textPrimary: '#1A202C',
+  textSecondary: '#4A5568',
+  textPlaceholder: '#A0AEC0',
+  textDisabled: '#CBD5E0',
+  textOnPrimary: '#FFFFFF',
+  border: '#E2E8F0',
+  borderLight: '#F0F4F8',
+  shadow: '#000000',
+  chipBg: '#F0F4F8',
+  chipBgSelected: '#2D5F2D',
+  chipBorder: '#E2E8F0',
+  chipBorderSelected: '#2D5F2D',
+  chipText: '#4A5568',
+  chipTextSelected: '#FFFFFF',
+  rxBadgeBg: '#E53E3E',
+  rxBadgeText: '#FFFFFF',
+  categoryText: '#718096',
+  imageBg: '#F0F4F8',
+} as const;
+
+export type ColorKey = keyof typeof Colors;

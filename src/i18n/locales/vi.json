@@ -1,0 +1,13 @@
+{
+    "product": {
+        "searchPlaceholder": "Tìm tên thuốc",
+        "productCount": "{{count}} sản phẩm",
+        "emptyTitle": "Không tìm thấy sản phẩm",
+        "emptySubtitle": "Thử tìm kiếm với từ khóa khác"
+    },
+    "cart": {
+        "sku": "SKU",
+        "qty": "SL",
+        "total": "T.Tiền"
+    }
+}
